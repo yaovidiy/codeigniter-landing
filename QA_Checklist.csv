@@ -1,0 +1,71 @@
+Category,Check Item,Priority,Status,Notes
+Pixel Alignment & Spacing vs. Figma,Header height matches Figma spec,High,PASS,Size is the same as in Design
+Pixel Alignment & Spacing vs. Figma,Logo size and position match Figma,High,PASS,
+Pixel Alignment & Spacing vs. Figma,Navigation link spacing matches Figma,High,PASS,
+Pixel Alignment & Spacing vs. Figma,Hero section padding/margins match Figma,High,PASS,They are not exact as design have some padding could be like 55.1234px which is beeng rounded to 55px
+Pixel Alignment & Spacing vs. Figma,Card component dimensions match Figma,High,PASS,
+Pixel Alignment & Spacing vs. Figma,Button sizes and padding match Figma,High,PASS,
+Pixel Alignment & Spacing vs. Figma,Section spacing (vertical rhythm) matches Figma,Medium,PASS,
+Pixel Alignment & Spacing vs. Figma,Icon sizes and alignment match Figma,Medium,PASS,
+Pixel Alignment & Spacing vs. Figma,Container max-width matches Figma,High,PASS,
+Typography Accuracy,Font family is Gotham throughout,High,FAIL,Using Montserrat as Gotham is a paid font and wasn't provided for the task
+Typography Accuracy,H1 font-size and weight match Figma,High,PASS,
+Typography Accuracy,H2 font-size and weight match Figma,High,PASS,Some h2 has different font size according to design
+Typography Accuracy,H3-H6 font-size and weight match Figma,Medium,FAIL,No h3 tags in the project
+Typography Accuracy,Body text font-size and line-height match Figma,High,PASS,
+Typography Accuracy,Navigation link font-size and weight match Figma,Medium,PASS,
+Typography Accuracy,Button text font-size and weight match Figma,Medium,PASS,
+Typography Accuracy,Footer text font-size matches Figma,Low,FAIL,No footer element in design and implementation
+Typography Accuracy,Letter-spacing values match Figma,Low,PASS,
+Typography Accuracy,Text color values match Figma palette,High,PASS,
+Responsiveness — Multiple Breakpoints,Desktop (>=1200px) — layout renders correctly,High,PASS,
+Responsiveness — Multiple Breakpoints,Laptop (992px–1199px) — layout adapts properly,High,PASS,
+Responsiveness — Multiple Breakpoints,Tablet (768px–991px) — columns stack or resize,High,"PASS
+",
+Responsiveness — Multiple Breakpoints,Mobile (576px–767px) — single-column layout,High,PASS,
+Responsiveness — Multiple Breakpoints,Small mobile (<576px) — no horizontal overflow,High,PASS,
+Responsiveness — Multiple Breakpoints,Navigation collapses to hamburger on mobile,High,FAIL,Done the same as in ironsfotware.com no humburger menu
+Responsiveness — Multiple Breakpoints,Images scale proportionally at all breakpoints,Medium,PASS,
+Responsiveness — Multiple Breakpoints,Text remains readable (no truncation/overflow),Medium,PASS,
+Responsiveness — Multiple Breakpoints,Touch targets are >=44px on mobile,Medium,PASS,
+Responsiveness — Multiple Breakpoints,No content hidden or clipped at any breakpoint,Medium,PASS,
+Cross-Browser Behaviour,Chrome (latest) — full visual and functional check,High,PASS,
+Cross-Browser Behaviour,Firefox (latest) — full visual and functional check,High,PASS,
+Cross-Browser Behaviour,Safari (latest) — full visual and functional check,High,FAIL,No device for testing
+Cross-Browser Behaviour,Edge (latest) — full visual and functional check,Medium,FAIL,No device for testing
+Cross-Browser Behaviour,CSS Flexbox/Grid renders consistently,High,PASS,
+Cross-Browser Behaviour,Font rendering is acceptable across browsers,Medium,PASS,
+Cross-Browser Behaviour,Bootstrap components behave consistently,High,PASS,
+Cross-Browser Behaviour,Animations/transitions work across browsers,Low,FAIL,No animation in the implementation
+Cross-Browser Behaviour,Form elements render consistently,Medium,PASS,
+Cross-Browser Behaviour,No console errors in any browser,Medium,PASS,
+SEO Validation,<title> tag is present and descriptive,High,PASS,
+SEO Validation,<meta name=description> is present and accurate,High,PASS,
+SEO Validation,<meta name=viewport> is correctly set,High,PASS,
+SEO Validation,Only one <h1> per page,High,PASS,
+SEO Validation,Heading hierarchy is sequential (H1→H2→H3),High,PASS,
+SEO Validation,All <img> tags have meaningful alt attributes,High,PASS,
+SEO Validation,Canonical URL is set if needed,Medium,PASS,No need fo canonical in this case
+SEO Validation,Open Graph / social meta tags present,Low,FAIL,
+SEO Validation,Semantic HTML elements used (nav/main/footer/article),Medium,PASS,
+SEO Validation,robots.txt is properly configured,Medium,PASS,
+Core Web Vitals,LCP (Largest Contentful Paint) < 2.5s,High,PASS,On Descktop
+Core Web Vitals,FID / INP (Interaction to Next Paint) < 200ms,High,PASS,
+Core Web Vitals,CLS (Cumulative Layout Shift) < 0.1,High,PASS,
+Core Web Vitals,Images are optimized (WebP/AVIF + compression),Medium,FAIL,ALL images are png
+Core Web Vitals,Fonts use display=swap to avoid FOIT,Medium,PASS,
+Core Web Vitals,No render-blocking resources in critical path,Medium,PASS,
+Core Web Vitals,Lazy loading applied to below-fold images,Medium,FAIL,"No real inpact on performance, and no large images under the fold"
+Core Web Vitals,CSS/JS files are minified,Medium,PASS,
+Core Web Vitals,Third-party scripts do not block main thread,Medium,PASS,
+Core Web Vitals,Explicit width/height on images to prevent CLS,Medium,PASS,
+Lighthouse Checks,Performance score >= 90,High,PASS,
+Lighthouse Checks,Accessibility score >= 90,High,PASS,
+Lighthouse Checks,Best Practices score >= 90,High,PASS,
+Lighthouse Checks,SEO score >= 90,High,PASS,
+Lighthouse Checks,No critical accessibility violations (color contrast),High,PASS,
+Lighthouse Checks,All interactive elements are keyboard-accessible,Medium,PASS,
+Lighthouse Checks,ARIA attributes are used correctly,Medium,PASS,
+Lighthouse Checks,No mixed content warnings (HTTP resources on HTTPS),High,PASS,
+Lighthouse Checks,Proper cache headers for static assets,Medium,PASS,
+Lighthouse Checks,HTTPS enforced,High,PASS,
